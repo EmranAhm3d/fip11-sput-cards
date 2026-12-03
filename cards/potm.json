@@ -1,0 +1,15 @@
+{
+  "type": "potm",
+  "cards": [
+    {"month": "2026-09", "playerid": 233419, "name": "Raphinha", "rating": 89, "position": "ST", "league": 53, "stats": [92, 87, 86, 88, 55, 77]},
+    {"month": "2026-09", "playerid": 247827, "name": "Olise", "rating": 91, "position": "RW", "league": 19, "stats": [84, 83, 90, 92, 48, 70]},
+    {"month": "2026-09", "playerid": 231447, "name": "Malen", "rating": 85, "position": "ST", "league": 31, "stats": [87, 85, 75, 86, 39, 70]},
+    {"month": "2026-09", "playerid": 190765, "name": "Groß", "rating": 84, "position": "CDM", "league": 13, "stats": [76, 79, 88, 83, 77, 79]},
+    {"month": "2026-09", "playerid": 241461, "name": "Ferran Torres", "rating": 85, "position": "ST", "league": 16, "stats": [89, 85, 80, 83, 42, 76]},
+    {"month": "2026-10", "playerid": 231747, "name": "Mbappé", "rating": 92, "position": "ST", "league": 53, "stats": [97, 92, 81, 93, 30, 77]},
+    {"month": "2026-10", "playerid": 205431, "name": "Füllkrug", "rating": 85, "position": "ST", "league": 19, "stats": [74, 90, 79, 86, 60, 89]},
+    {"month": "2026-10", "playerid": 251769, "name": "Calò", "rating": 85, "position": "CDM", "league": 31, "stats": [80, 67, 82, 86, 82, 88]},
+    {"month": "2026-10", "playerid": 259197, "name": "Jackson", "rating": 85, "position": "ST", "league": 13, "stats": [84, 85, 75, 85, 46, 82]},
+    {"month": "2026-10", "playerid": 251170, "name": "Sinayoko", "rating": 86, "position": "ST", "league": 16, "stats": [85, 87, 81, 87, 53, 86]}
+  ]
+}

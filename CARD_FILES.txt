@@ -1,0 +1,126 @@
+SP Ultimate Team: card files
+============================
+
+The special cards come from the .json files in this folder:
+
+  totw.json     Team of the Week cards
+  icons.json    Icons
+  heroes.json   Heroes
+  futurestars.json   Future Stars
+  potm.json     Player of the Month
+
+SPUT reads this folder every time you enter SP Ultimate Team. If nothing changed since the last
+time, it uses what it already has. If you edit a file while the game is running, leave SPUT and
+enter it again. There is no need to restart the game.
+
+You can add more files (for example totw_2027.json). Each file only needs a "type" of
+"totw", "icon", "hero", "futurestars" or "potm". File names don't matter.
+
+Save the files as UTF-8 (Notepad: Save As > Encoding UTF-8). Accents like Pelé and Vlahović are fine.
+
+
+totw.json
+---------
+{
+  "type": "totw",
+  "weeks": [
+    {"week": 11, "release": "2026-11-25 18:00"}
+  ],
+  "cards": [
+    {"week": 11, "playerid": 251854, "name": "Pedri", "rating": 91, "stats": [78, 78, 90, 92, 79, 77]},
+    {"week": 11, "playerid": 231447, "name": "Malen", "rating": 84}
+  ]
+}
+
+  weeks      When each week comes out, in UTC (UK time in winter; UK time minus 1 hour in summer).
+             A week's cards are not in packs or on the market before this. A week with no
+             release time counts as out.
+  week       Which week the card belongs to.
+  playerid   The player's id in the FIFA 11 database (the same id as in FC 27).
+             The player must be in the database: the card is his database card, upgraded.
+  name       Only there to help you read the file. The card shows the database name.
+  rating     The TOTW rating.
+  stats      Optional: the six card stats as EA shows them:
+             PAC SHO PAS DRI DEF PHY  (goalkeepers: DIV HAN KIC REF SPD POS).
+             Without it, each stat goes up by (TOTW rating - database rating).
+  position   Optional: GK, CB, LB, RB, CDM, CM, CAM, LM, RM, LW, RW, ST, CF ...
+             (or the FIFA 11 number 0-27). Without it, the database position.
+
+In a match a TOTW card plays at its TOTW rating: every attribute that counts for his position goes
+up by (TOTW rating - database rating).
+
+A player can be in several weeks. Each week is a different card, and you can own them all.
+
+
+icons.json / heroes.json
+------------------------
+{
+  "type": "icon",
+  "cards": [
+    {"playerid": 237067, "name": "Pelé", "rating": 95, "position": "CAM", "nation": 54, "team": 111205,
+     "league": 384, "stats": [93, 93, 89, 94, 73, 89]}
+  ]
+}
+
+  For "type": "hero" it's the same.
+  playerid   The player's id in the FIFA 11 database (his miniface and in-match player).
+  name       The name on the card.
+  rating, position, stats   as above (all needed here).
+  nation, team, league      FIFA 11 database ids (for chemistry and the card's badges). The classic
+             teams are league 384.
+
+Icons and Heroes are in gold packs (Icon 2%, Hero 3%) and now and then on the transfer market.
+
+
+futurestars.json
+----------------
+{
+  "type": "futurestars",
+  "cards": [
+    {"playerid": 83494, "name": "Rayan", "rating": 90, "position": "RM", "stats": [91, 87, 84, 90, 45, 80]}
+  ]
+}
+
+  playerid, name, rating, stats, position   as in totw.json (stats and position optional).
+  One Future Stars card per player. They are in gold packs (3%) and now and then on the transfer
+  market, and play at their Future Stars rating like TOTW cards.
+
+
+potm.json
+---------
+{
+  "type": "potm",
+  "cards": [
+    {"month": "2026-10", "playerid": 231747, "name": "Mbappé", "rating": 92, "position": "ST",
+     "league": 53, "stats": [97, 92, 81, 93, 30, 77]}
+  ]
+}
+
+  month      The month the award is for ("2026-09" = September 2026).
+  league     Optional: which league's POTM card it is, as a FIFA 11 league id. The card's design
+             follows it: 13 Premier League, 19 Bundesliga, 53 LaLiga, 31 Serie A, 16 Ligue 1.
+             Without it, the player's own league. Any other league gets the Ligue 1 design.
+  playerid, name, rating, stats, position   as in totw.json.
+
+  Each POTM card is a one-time Squad Building Challenge ("POTM Mbappé") and now and then on the
+  transfer market. A player can have a POTM card for several months.
+
+
+When something is wrong
+-----------------------
+A card that can't be used is left out; the others still work. The first time you enter SPUT in a
+game session, a message tells you how many lines were left out, and cards_log.txt in this folder says which ones and why,
+for example:
+
+  totw.json, card 7: rating missing or not 1-99
+  icons.json: not read: line 12, column 40: expected , or } (a missing comma?)
+
+If a whole file can't be read (a missing comma or quote), nothing from that file is used until
+it's fixed. The log gives the line and column.
+
+
+Cards you already own
+---------------------
+Your save keeps a copy of every special card you own. If you remove or change a card's line later,
+the card in your club keeps working (with the copy), but it won't come out of packs any more.
+If you change a card you own (a new rating, say), the card in your club shows the new values.

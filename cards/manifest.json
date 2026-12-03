@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "files": [
+  {
+   "name": "futurestars.json",
+   "size": 5511,
+   "crc32": "d3be1426"
+  },
+  {
+   "name": "heroes.json",
+   "size": 7633,
+   "crc32": "85c54d19"
+  },
+  {
+   "name": "icons.json",
+   "size": 17092,
+   "crc32": "95b1ae50"
+  },
+  {
+   "name": "potm.json",
+   "size": 1517,
+   "crc32": "c46ed931"
+  },
+  {
+   "name": "totw.json",
+   "size": 19510,
+   "crc32": "7f2ddb25"
+  }
+ ]
+}
