@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "files": [
   {
    "name": "futurestars.json",
@@ -23,8 +23,8 @@
   },
   {
    "name": "totw.json",
-   "size": 19510,
-   "crc32": "7f2ddb25"
+   "size": 21945,
+   "crc32": "ee7dd161"
   }
  ]
 }
